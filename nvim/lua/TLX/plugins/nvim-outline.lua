@@ -70,7 +70,7 @@ return {
 
 		require("outline").setup({
 			outline_window = {
-				position = "left",
+				position = "right",
 				width = outline_width_percentage,
 				relative_width = true,
 			},

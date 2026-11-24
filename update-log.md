@@ -1,5 +1,9 @@
 # Update Log
 
+## 2026-11-24
+
+- Moved Neovim's outline sidebar to the right side, preserving its existing width and behavior.
+
 ## 2026-11-06
 
 - Added one-second Neovim checks for external changes in visible, unmodified file buffers so OpenCode edits reload without requiring focus changes; unsaved edits remain protected.
