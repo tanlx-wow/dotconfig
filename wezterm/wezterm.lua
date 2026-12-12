@@ -31,13 +31,24 @@ config.color_scheme = "Tokyo Night Moon"
 -- 	brights = { "#214969", "#E52E2E", "#44FFB1", "#FFE073", "#A277FF", "#a277ff", "#24EAF7", "#24EAF7" },
 -- }
 
-config.font = wezterm.font("MesloLGS Nerd Font Mono")
+config.font = wezterm.font("Maple Mono NF CN")
 config.font_size = 16
 config.line_height = 1
 
 config.enable_tab_bar = false
 
 config.window_decorations = "RESIZE"
+-- Match vertical margins without adding leftover grid space below tmux.
+config.window_padding = {
+  left = "1cell",
+  right = "1cell",
+  top = "0.5cell",
+  bottom = "0.5cell",
+}
+config.window_content_alignment = {
+  horizontal = "Left",
+  vertical = "Bottom",
+}
 config.window_frame = {
 	border_left_width = 0,
 	border_right_width = 0,

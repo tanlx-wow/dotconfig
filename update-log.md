@@ -1,5 +1,10 @@
 # Update Log
 
+## 2026-12-12
+
+- Matched WezTerm's top and bottom margins at half a cell and bottom-aligned the terminal grid to avoid extra space below tmux's status bar after font changes.
+- Set WezTerm's font to the installed Maple Mono NF CN family, also used by Yazi and Neovim running inside WezTerm.
+
 ## 2026-11-24
 
 - Moved Neovim's outline sidebar to the right side, preserving its existing width and behavior.
