@@ -1,5 +1,9 @@
 # Update Log
 
+## 2026-12-13
+
+- Replaced the tmux PowerKit disk indicator with hostname in the status bar.
+
 ## 2026-12-12
 
 - Matched WezTerm's top and bottom margins at half a cell and bottom-aligned the terminal grid to avoid extra space below tmux's status bar after font changes.
